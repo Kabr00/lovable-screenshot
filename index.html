@@ -1,0 +1,33 @@
+import { Button } from "@/components/ui/button";
+
+const Index = () => {
+  return (
+    <main className="flex min-h-screen items-center justify-center bg-background">
+      <div className="absolute inset-0 bg-gradient-hero opacity-50" />
+      
+      <section className="relative z-10 container mx-auto px-4 text-center max-w-4xl">
+        <div className="space-y-8 animate-fade-in">
+          <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-foreground tracking-tight">
+            Levin Mbugua
+          </h1>
+          
+          <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto font-light">
+            Creative developer & designer crafting beautiful digital experiences
+          </p>
+          
+          <div className="pt-4">
+            <Button 
+              variant="hero" 
+              size="lg"
+              className="text-base md:text-lg px-8 py-6 h-auto font-semibold"
+            >
+              View My Projects
+            </Button>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+};
+
+export default Index;
